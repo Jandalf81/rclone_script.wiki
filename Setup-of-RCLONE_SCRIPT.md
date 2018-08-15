@@ -2,6 +2,7 @@ How to setup RCLONE_SCRIPT
 
 ## OPTIONAL but recommended: Configure access via SSH
 
+Look at this wiki page to get access to RetroPie's console via SSH
 
 ## Starting the installer
 
@@ -14,10 +15,20 @@ into the console or into the SSH terminal.
 [[[images/installer/installer_02-th.jpg]]](images/installer/installer_02.jpg)
 
 If you are curious what exactly that script does, you can look into it via
-`nano ~/scripts/rclone_script/rclone_script-install.sh`
+```bash
+nano ~/scripts/rclone_script/rclone_script-install.sh
+``` 
 
 Next, make that script executable:
-`chmod +x ~/scripts/rclone_script/rclone_script-install.sh`
+```bash
+chmod +x ~/scripts/rclone_script/rclone_script-install.sh
+``` 
+
+[[[images/installer/installer_03-th.jpg]]](images/installer/installer_03.jpg)
 
 Now, start the script:
-`~/scripts/rclone_script/rclone_script-install.sh`
+```bash
+~/scripts/rclone_script/rclone_script-install.sh
+```
+
+[[[images/installer/installer_04-th.jpg]]](images/installer/installer_04.jpg)
