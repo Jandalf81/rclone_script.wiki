@@ -81,7 +81,7 @@ Do ***not*** distribute this token as it gives ANYONE FULL ACCESS to your DropBo
 
 ## Back on your RetroPie
 
-Paste that authorization into the console
+Paste that authorization into the console and hit ENTER
 
 [[[images/remote-DropBox/remote-DropBox_15-th.jpg]]](images/remote-DropBox/remote-DropBox_15.jpg)
 

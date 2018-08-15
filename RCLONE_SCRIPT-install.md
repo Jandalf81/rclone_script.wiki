@@ -56,8 +56,8 @@ Of course, that will fail if _RCLONE_ has just been installed, so the script wil
 [[[images/installer/installer_10-th.jpg]]](images/installer/installer_10.jpg)
 
 Creating a new 'remote' is explained on these pages:
-* TODO: Creating a remote to DropBox
-* TODO: Creating a remote to Google Drive
+* [Creating a remote to DropBox](remote-DropBox) 
+* TODO: [Creating a remote to DropBox](remote-GoogleDrive) 
 
 ### Installer: PNGVIEW
 
