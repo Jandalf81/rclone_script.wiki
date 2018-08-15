@@ -1,6 +1,4 @@
-How to setup RCLONE_SCRIPT
-
-## OPTIONAL but recommended: Configure access via SSH
+## OPTIONAL BUT RECOMMENDED: Configure access via SSH
 
 Look at this wiki page to get access to RetroPie's console via SSH
 
@@ -32,3 +30,30 @@ Now, start the script:
 ```
 
 [[[images/installer/installer_04-th.jpg]]](images/installer/installer_04.jpg)
+
+## The installer
+
+### Welcome page
+
+You will be greeted by this welcome page explaining the things this script is going to does
+
+[[[images/installer/installer_05-th.jpg]]](images/installer/installer_05.jpg)
+
+### Installer: RCLONE
+
+First, the script will test if _RCLONE_ is installed on your RetroPie.
+
+[[[images/installer/installer_06-th.jpg]]](images/installer/installer_06.jpg)
+
+On most RetroPies, this will not be found, so the script will now download the binary of _RCLONE_
+
+[[[images/installer/installer_07-th.jpg]]](images/installer/installer_07.jpg)
+
+Next, the script will check if there's a 'remote' (sync destination) called _retropie_ in _RCLONE_
+
+[[[images/installer/installer_08-th.jpg]]](images/installer/installer_08.jpg)
+
+Of course, that will fail if _RCLONE_ has just been installed, so the script will create a new 'remote' with your help
+
+[[[images/installer/installer_09-th.jpg]]](images/installer/installer_09.jpg)
+[[[images/installer/installer_10-th.jpg]]](images/installer/installer_10.jpg)
