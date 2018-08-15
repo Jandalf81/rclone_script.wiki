@@ -6,7 +6,9 @@ How to setup RCLONE_SCRIPT
 ## Starting the installer
 
 First, download the installer script by entering 
-`wget -N -P ~/scripts/rclone_script https://raw.githubusercontent.com/Jandalf81/rclone_script/master/rclone_script-install.sh;` 
+```bash
+wget -N -P ~/scripts/rclone_script https://raw.githubusercontent.com/Jandalf81/rclone_script/master/rclone_script-install.sh;
+``` 
 into the console or into the SSH terminal.
 
 [[[images/installer/installer_02-th.jpg]]](images/installer/installer_02.jpg)
