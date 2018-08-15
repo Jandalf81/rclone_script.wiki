@@ -1,11 +1,20 @@
 How to setup RCLONE_SCRIPT
 
-# Getting the installer
+## OPTIONAL but recommended: Configure access via SSH
 
-## Download and start the setup script by entering the following commands into the command line (BaSh): 
 
-```bash
-wget -N -P ~/scripts https://raw.githubusercontent.com/Jandalf81/rclone_script/master/rclone_script-install.sh;
-chmod 755 ~/scripts/rclone_script-install.sh;
-~/scripts/rclone_script-install.sh;
-```
+## Starting the installer
+
+First, download the installer script by entering 
+`wget -N -P ~/scripts/rclone_script https://raw.githubusercontent.com/Jandalf81/rclone_script/master/rclone_script-install.sh;` 
+into the console or into the SSH terminal. 
+[[[images/installer/installer_02-th.jpg]]]([[images/putty_ncurses_ok.jpg]])
+
+If you are curious what exactly that script does, you can look into it via
+`nano ~/scripts/rclone_script/rclone_script-install.sh`
+
+Next, make that script executable:
+`chmod +x ~/scripts/rclone_script/rclone_script-install.sh`
+
+Now, start the script:
+`~/scripts/rclone_script/rclone_script-install.sh`
