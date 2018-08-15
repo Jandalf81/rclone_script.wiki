@@ -102,20 +102,33 @@ _RUNCOMMAND_ is not another tool to be installed, it's a set of scripts. These t
 
 ### Installer: Local SAVEFILE directory
 
-Next, a new local directory '~/RetroPie/saves' for your savefiles will be created. This is done so the ROMs and their savefiles are separated. I wanted to be sure to not accidentially make you upload copyrighted material (e. g. the ROM) to a cloud serivce as that would be quite illegal. 
+Next, a new local directory '~/RetroPie/saves' for your savefiles will be created. This is done so the ROMs and their savefiles are separated. I wanted to be sure to not accidentially make you upload copyrighted material (e. g. the ROM) to a cloud serivce as that would be quite illegal. For each system directory in '\~/RetroPie/roms', a new subdirectory inside '\~/RetroPie/saves' will be created. This is where you will have to put any savefiles you might already have
 
 [[[images/installer/installer_23-th.jpg]]](images/installer/installer_23.jpg)
-
-For each system directory in '\~/RetroPie/roms', a new subdirectory inside '\~/RetroPie/saves' will be created. This is where you will have to put any savefiles you might already have
-
 [[[images/installer/installer_24-th.jpg]]](images/installer/installer_24.jpg)
 
 ### Installer: Remote SAVEFILE directory
 
-Now, your configured _remote base directory_ will be created if it does not already exist
+Now, your configured _remote base directory_ will be created if it does not already exist. Also, new subdirectories for each system will be created at the remote destination
 
 [[[images/installer/installer_25-th.jpg]]](images/installer/installer_25.jpg)
-
-Also, new subdirectories for each system will be created at the remote destination
-
 [[[images/installer/installer_26-th.jpg]]](images/installer/installer_26.jpg)
+
+### Installer: Configure RETROARCH
+
+_RetroArch_ is the set of emulators used by RetroPie. Since we just made new directories for the savefiles we need to tell the emulators where these savefiles are from now on. Luckily, RetroPie already has a bunch of configuration files for each system, so the installer script simply writes the new paths into those configuration files
+
+[[[images/installer/installer_27-th.jpg]]](images/installer/installer_27.jpg)
+
+### Installer: Finalizing
+
+In this last step, the settings for _RCLONE_SCRIPT_ will be saved. (I don't know why the status of this last step does not update...Ignore this, please)
+
+[[[images/installer/installer_28-th.jpg]]](images/installer/installer_28.jpg)
+[[[images/installer/installer_29-th.jpg]]](images/installer/installer_29.jpg)
+
+### Installer: Summary
+
+That's it, setup is complete! The installer script will show you a summary page, reminding you to move your savefiles manually. After a reboot, everything should be up and running!
+
+[[[images/installer/installer_30-th.jpg]]](images/installer/installer_30.jpg)
