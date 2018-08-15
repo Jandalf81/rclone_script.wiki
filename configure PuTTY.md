@@ -2,11 +2,11 @@
 
 This is what the dialog should look like:
 
-[Garbled Dialog](images/putty_ncurses_garbled.jpg)
+[[images/putty_ncurses_garbled.jpg]]
 
 This is what the dialog looks like right now:
 
-[OK Dialog](images/putty_ncurses_ok.jpg)
+[[images/putty_ncurses_ok.jpg]]
 
 ## Cause
 
