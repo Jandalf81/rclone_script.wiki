@@ -35,7 +35,7 @@ Now, start the script:
 
 ### Welcome page
 
-You will be greeted by this welcome page explaining the things this script is going to does
+You will be greeted by this welcome page explaining the things this script is going to do
 
 [[[images/installer/installer_05-th.jpg]]](images/installer/installer_05.jpg)
 
@@ -95,7 +95,7 @@ Next, you can decide if you want to see notification whenever _RCLONE_SCRIPT_ do
 
 ### Installer: RUNCOMMAND
 
-_RUNCOMMAND_ is not another tool to be installed, it's a set of scripts. These two scripts are executed by EmulationStation whenever a ROM is started or stopped. These scripts are created or changed so that they call one of the scripts installed in step 4 which in turn starts _RCLONE_ to actually synchronize the save files
+_RUNCOMMAND_ is not another tool to be installed, it's a set of scripts. These two scripts are executed by EmulationStation whenever a ROM is started or stopped. These scripts are created or changed so that they call one of the scripts installed in step 4 which in turn starts _RCLONE_ to actually synchronize the save files, creates a PNG-image containing the notification via _IMAGEMAGICK_ and then shows that PNG-image using _PNGVIEW_
 
 [[[images/installer/installer_21-th.jpg]]](images/installer/installer_21.jpg)
 [[[images/installer/installer_22-th.jpg]]](images/installer/installer_22.jpg)
@@ -109,7 +109,7 @@ Next, a new local directory '~/RetroPie/saves' for your savefiles will be create
 
 ### Installer: Remote SAVEFILE directory
 
-Now, your configured _remote base directory_ will be created if it does not already exist. Also, new subdirectories for each system will be created at the remote destination
+Now, your configured _remote base directory_ (from step 4) will be created if it does not already exist. Also, new subdirectories for each system will be created at the remote destination if necessary
 
 [[[images/installer/installer_25-th.jpg]]](images/installer/installer_25.jpg)
 [[[images/installer/installer_26-th.jpg]]](images/installer/installer_26.jpg)
