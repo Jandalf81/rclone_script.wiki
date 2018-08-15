@@ -57,3 +57,15 @@ Of course, that will fail if _RCLONE_ has just been installed, so the script wil
 
 [[[images/installer/installer_09-th.jpg]]](images/installer/installer_09.jpg)
 [[[images/installer/installer_10-th.jpg]]](images/installer/installer_10.jpg)
+
+Creating a new 'remote' is explained on these pages:
+* TODO: Creating a remote to DropBox
+* TODO: Creating a remote to Google Drive
+
+### Installer: PNGVIEW
+
+The script will now check if _PNGVIEW_ is installed. Again, on most systems this will not be found, so it's now downloaded in source and then compiled and installed.
+
+[[[images/installer/installer_11-th.jpg]]](images/installer/installer_11.jpg)
+[[[images/installer/installer_12-th.jpg]]](images/installer/installer_12.jpg)
+[[[images/installer/installer_12-th.jpg]]](images/installer/installer_12.jpg)
