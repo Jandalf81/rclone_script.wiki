@@ -1,10 +1,10 @@
 # What to do when the dialogs are garbled
 
-This is what the dialog should look like:
+This is what the dialog looks like right now:
 
 [[images/putty_ncurses_garbled.jpg]]
 
-This is what the dialog looks like right now:
+This is what the dialog should look like:
 
 [[images/putty_ncurses_ok.jpg]]
 
