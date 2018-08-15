@@ -41,19 +41,16 @@ You will be greeted by this welcome page explaining the things this script is go
 
 ### Installer: RCLONE
 
-First, the script will test if _RCLONE_ is installed on your RetroPie.
+First, the script will test if _RCLONE_ is installed on your RetroPie. On most RetroPies, this will not be found, so the script will now download the binary of _RCLONE_
 
 [[[images/installer/installer_06-th.jpg]]](images/installer/installer_06.jpg)
-
-On most RetroPies, this will not be found, so the script will now download the binary of _RCLONE_
-
 [[[images/installer/installer_07-th.jpg]]](images/installer/installer_07.jpg)
 
 Next, the script will check if there's a 'remote' (sync destination) called _retropie_ in _RCLONE_
 
 [[[images/installer/installer_08-th.jpg]]](images/installer/installer_08.jpg)
 
-Of course, that will fail if _RCLONE_ has just been installed, so the script will create a new 'remote' with your help
+Of course, that will fail if _RCLONE_ has just been installed, so the script will make you create a new 'remote'
 
 [[[images/installer/installer_09-th.jpg]]](images/installer/installer_09.jpg)
 [[[images/installer/installer_10-th.jpg]]](images/installer/installer_10.jpg)
@@ -76,3 +73,22 @@ _IMAGEMAGICK_ is the next tool which will be checked and installed if necessary.
 
 [[[images/installer/installer_14-th.jpg]]](images/installer/installer_14.jpg)
 [[[images/installer/installer_15-th.jpg]]](images/installer/installer_15.jpg)
+
+### Installer: RCLONE_SCRIPT
+
+The script will now download other script files and put them on your RetroPie. A menu item to configure _RCLONE_SCRIPT_ will be created
+
+[[[images/installer/installer_16-th.jpg]]](images/installer/installer_16.jpg)
+[[[images/installer/installer_17-th.jpg]]](images/installer/installer_17.jpg)
+
+Next, you have to do something. The script will ask you some questions which you need to answer.
+
+[[[images/installer/installer_18-th.jpg]]](images/installer/installer_18.jpg)
+
+You need to enter a path for your _remote base directory_. This is where your savefiles will be put in your configured 'remote'. I recommend using the default path of 'RetroArch'. You could also enter a subdirectory here. Either way, this directory will later be created by the script if necessary.
+
+[[[images/installer/installer_19-th.jpg]]](images/installer/installer_19.jpg)
+
+Next, you can decide if you want to see notification whenever _RCLONE_SCRIPT_ does anything. I strongly suggest you enable these
+
+[[[images/installer/installer_20-th.jpg]]](images/installer/installer_20.jpg)
