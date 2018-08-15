@@ -27,4 +27,4 @@ Use this item to enable or disable the notifications altogether. Disabling this 
 
 You can uninstall _RCLONE_SCRIPT_ completely using this menu item. See the following Wiki page for further explanation what happens then:
 
-[Uninstall RCLONE_SCRIPT]
+[[Uninstall RCLONE_SCRIPT]]
