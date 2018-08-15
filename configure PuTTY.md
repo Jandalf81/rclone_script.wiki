@@ -2,11 +2,11 @@
 
 This is what the dialog should look like:
 
-[Garbled Dialog](/images/putty_ncurses_garbled.jpg)
+[Garbled Dialog](images/putty_ncurses_garbled.jpg)
 
 This is what the dialog looks like right now:
 
-[OK Dialog](/images/putty_ncurses_ok.jpg)
+[OK Dialog](images/putty_ncurses_ok.jpg)
 
 ## Cause
 
@@ -23,6 +23,8 @@ There are at least 2 solutions:
    * Don't forget to save these changes in your PuTTY session
 2. Configure ncurses
    * Tell _ncurses_ not to switch to the alternate character set for the active session: 
+   
    `export NCURSES_NO_UTF8_ACS=1`
    * Make BaSh always do this when you connect: 
+   
    `echo export NCURSES_NO_UTF8_ACS=1 >> ~/.bashrc`
