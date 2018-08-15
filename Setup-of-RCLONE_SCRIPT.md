@@ -106,7 +106,7 @@ Next, a new local directory '~/RetroPie/saves' for your savefiles will be create
 
 [[[images/installer/installer_23-th.jpg]]](images/installer/installer_23.jpg)
 
-For each system directory in '~/RetroPie/roms', a new subdirectory inside '~/RetroPie/saves' will be created. This is where you will have to put any savefiles you might already have
+For each system directory in '\~/RetroPie/roms', a new subdirectory inside '\~/RetroPie/saves' will be created. This is where you will have to put any savefiles you might already have
 
 [[[images/installer/installer_24-th.jpg]]](images/installer/installer_24.jpg)
 
