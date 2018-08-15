@@ -64,8 +64,15 @@ Creating a new 'remote' is explained on these pages:
 
 ### Installer: PNGVIEW
 
-The script will now check if _PNGVIEW_ is installed. Again, on most systems this will not be found, so it's now downloaded in source and then compiled and installed.
+The script will now check if _PNGVIEW_ is installed. Again, on most systems this will not be found, so it's now downloaded in source and then compiled and installed. This step might need some time.
 
 [[[images/installer/installer_11-th.jpg]]](images/installer/installer_11.jpg)
 [[[images/installer/installer_12-th.jpg]]](images/installer/installer_12.jpg)
-[[[images/installer/installer_12-th.jpg]]](images/installer/installer_12.jpg)
+[[[images/installer/installer_13-th.jpg]]](images/installer/installer_13.jpg)
+
+### Installer: IMAGEMAGICK
+
+_IMAGEMAGICK_ is the next tool which will be checked and installed if necessary. Unlike the other tools, _IMAGEMAGICK_ will be installed via _apt-get_, which might take a while.
+
+[[[images/installer/installer_14-th.jpg]]](images/installer/installer_14.jpg)
+[[[images/installer/installer_15-th.jpg]]](images/installer/installer_15.jpg)
