@@ -9,7 +9,7 @@ First, download the installer script by entering
 `wget -N -P ~/scripts/rclone_script https://raw.githubusercontent.com/Jandalf81/rclone_script/master/rclone_script-install.sh;` 
 into the console or into the SSH terminal.
 
-[[[images/installer/installer_02-th.jpg]]]([[images/installer/installer_02.jpg]])
+[[[images/installer/installer_02-th.jpg]]](images/installer/installer_02.jpg)
 
 If you are curious what exactly that script does, you can look into it via
 `nano ~/scripts/rclone_script/rclone_script-install.sh`
