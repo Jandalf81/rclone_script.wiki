@@ -92,3 +92,30 @@ You need to enter a path for your _remote base directory_. This is where your sa
 Next, you can decide if you want to see notification whenever _RCLONE_SCRIPT_ does anything. I strongly suggest you enable these
 
 [[[images/installer/installer_20-th.jpg]]](images/installer/installer_20.jpg)
+
+### Installer: RUNCOMMAND
+
+_RUNCOMMAND_ is not another tool to be installed, it's a set of scripts. These two scripts are executed by EmulationStation whenever a ROM is started or stopped. These scripts are created or changed so that they call one of the scripts installed in step 4 which in turn starts _RCLONE_ to actually synchronize the save files
+
+[[[images/installer/installer_21-th.jpg]]](images/installer/installer_21.jpg)
+[[[images/installer/installer_22-th.jpg]]](images/installer/installer_22.jpg)
+
+### Installer: Local SAVEFILE directory
+
+Next, a new local directory '~/RetroPie/saves' for your savefiles will be created. This is done so the ROMs and their savefiles are separated. I wanted to be sure to not accidentially make you upload copyrighted material (e. g. the ROM) to a cloud serivce as that would be quite illegal. 
+
+[[[images/installer/installer_23-th.jpg]]](images/installer/installer_23.jpg)
+
+For each system directory in '~/RetroPie/roms', a new subdirectory inside '~/RetroPie/saves' will be created. This is where you will have to put any savefiles you might already have
+
+[[[images/installer/installer_24-th.jpg]]](images/installer/installer_24.jpg)
+
+### Installer: Remote SAVEFILE directory
+
+Now, your configured _remote base directory_ will be created if it does not already exist
+
+[[[images/installer/installer_25-th.jpg]]](images/installer/installer_25.jpg)
+
+Also, new subdirectories for each system will be created at the remote destination
+
+[[[images/installer/installer_26-th.jpg]]](images/installer/installer_26.jpg)
