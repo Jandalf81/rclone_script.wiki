@@ -1,9 +1,9 @@
-SSH is short for SecureSHell. In short, this gives us remote access to RetroPie's command line to execute commands directly on the RetroPie. Read more about this on Wikipedia: [[https://en.wikipedia.org/wiki/Secure_Shell]]
+SSH is short for Secure SHell. In short, this gives us remote access to RetroPie's command line to execute commands directly on the RetroPie. Read more about this on Wikipedia: [[https://en.wikipedia.org/wiki/Secure_Shell]]
 
 ## Allow SSH access to your RetroPie
 
 * Open the _RetroPie menu_
-* Open _RasPi Config_
+* Open _RASPI-CONFIG_
 * You'll now see an old-looking menu. This menu can be controlled via controller or keyboard
 * Select the item "5 Interface Options" (UP / DOWN), then navigate to the "Select" button (LEFT / RIGHT), push the "B" button on your controller or ENTER on your keyboard
 * Now, select  the item "P2 SSH" and hit the "Select" button

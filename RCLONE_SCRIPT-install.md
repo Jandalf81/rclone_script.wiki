@@ -1,7 +1,3 @@
-## OPTIONAL BUT RECOMMENDED: Configure access via SSH
-
-Look at this wiki page to get access to RetroPie's console via SSH
-
 ## Starting the installer
 
 First, download the installer script by entering 
