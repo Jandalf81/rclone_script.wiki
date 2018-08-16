@@ -1,16 +1,21 @@
 ## Getting console access to your RetroPie
 
-* [[enable-SSH-access]]
-* [[configure-PuTTY]]
+* First, you need to [enable SSH access](enable-SSH-access) to your RetroPie
+* You should also [configure PuTTY](configure-PuTTY)
 
 ## RCLONE_SCRIPT
 
-* [[RCLONE_SCRIPT-install]]
-* [[RCLONE_SCRIPT-menu]]
-* [[RCLONE_SCRIPT-in-action]]
-* [[RCLONE_SCRIPT-uninstall]]
+* Then, you can [install RCLONE_SCRIPT](RCLONE_SCRIPT-install)
+* Next, take a look at [RCLONE_SCRIPT's menu](RCLONE_SCRIPT-menu)
+* Here you can see [RCLONE_SCRIPT in action](RCLONE_SCRIPT-in-action)
+* Read this if you want to [uninstall RCLONE_SCRIPT](RCLONE_SCRIPT-uninstall)
 
 ## Create remotes with RCLONE CONFIG
 
-* [[remote-DropBox]]
-* [[remote-GoogleDrive]]
+* [Create a remote to DropBox](remote-DropBox
+* [Create a remote to Google Drive](remote-GoogleDrive))
+
+## More
+
+* Sync and play on Android
+* Sync and play on Windows
