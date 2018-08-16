@@ -12,8 +12,8 @@
 
 ## Create remotes with RCLONE CONFIG
 
-* [Create a remote to DropBox](remote-DropBox
-* [Create a remote to Google Drive](remote-GoogleDrive))
+* [Create a remote to DropBox](remote-DropBox)
+* [Create a remote to Google Drive](remote-GoogleDrive)
 
 ## More
 
