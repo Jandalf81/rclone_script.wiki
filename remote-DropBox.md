@@ -87,7 +87,7 @@ Paste that authorization into the console and hit ENTER
 
 [[[images/remote-DropBox/remote-DropBox_15-th.jpg]]](images/remote-DropBox/remote-DropBox_15.jpg)
 
-You'll see a summary of the new 'remote' now. Confirm these settings now --> _y_
+You'll see a summary of the new 'remote' now. Confirm these settings --> _y_
 
 [[[images/remote-DropBox/remote-DropBox_16-th.jpg]]](images/remote-DropBox/remote-DropBox_16.jpg)
 

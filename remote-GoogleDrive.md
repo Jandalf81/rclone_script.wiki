@@ -15,7 +15,7 @@ Start _RCLONE_'s configuration via
 rclone config
 ```
 
-Create a _New remote_ --> n
+Create a _New remote_ --> _n_
 
 [[[images/remote-GoogleDrive/remote-GoogleDrive_01-th.jpg]]](images/remote-GoogleDrive/remote-GoogleDrive_01.jpg)
 
@@ -87,11 +87,11 @@ Paste the code into the console and hit Enter
 
 [[[images/remote-GoogleDrive/remote-GoogleDrive_16-th.jpg]]](images/remote-GoogleDrive/remote-GoogleDrive_16.jpg)
 
-Do not configure this as a team drive --> _n_
+Do not _configure this as a team drive_ --> _n_
 
 [[[images/remote-GoogleDrive/remote-GoogleDrive_17-th.jpg]]](images/remote-GoogleDrive/remote-GoogleDrive_17.jpg)
 
-You'll see a summary of the new 'remote' now. Confirm these settings now --> _y_
+You'll see a summary of the new 'remote' now. Confirm these settings --> _y_
 
 [[[images/remote-GoogleDrive/remote-GoogleDrive_18-th.jpg]]](images/remote-GoogleDrive/remote-GoogleDrive_18.jpg)
 
