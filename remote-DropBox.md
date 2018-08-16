@@ -1,4 +1,6 @@
-This will show you how to configure a _RCLONE_ remote with DropBox.
+This will show you how to configure a _RCLONE_ remote to _DropBox_.
+
+The original documentation by _RCLONE_ can be found here: [[https://rclone.org/dropbox/]]
 
 ## What you will need
 
@@ -77,7 +79,7 @@ Copy that authorization code, beginning with '{"access_token":...' and ending wi
 
 ***ATTENTION***
 
-Do ***not*** distribute this token as it gives ANYONE FULL ACCESS to your DropBox! You can revoke that token, though. Head to [[https://www.dropbox.com/account/connected_apps]] and remove 'rclone' there.
+Do ***not*** distribute this token as it gives ANYONE FULL ACCESS to your _DropBox_! You can revoke that token, though. Head to [[https://www.dropbox.com/account/connected_apps]] and remove 'rclone' there.
 
 ## Back on your RetroPie
 
