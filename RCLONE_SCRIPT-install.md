@@ -57,7 +57,7 @@ Of course, that will fail if _RCLONE_ has just been installed, so the script wil
 
 Creating a new 'remote' is explained on these pages:
 * [Creating a remote to DropBox](remote-DropBox) 
-* TODO: [Creating a remote to DropBox](remote-GoogleDrive) 
+* [Creating a remote to Google Drive](remote-GoogleDrive) 
 
 ### Installer: PNGVIEW
 

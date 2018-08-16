@@ -18,7 +18,7 @@ Please note that you should alter only ***one side*** of the file in these cases
 
 ## Toggle "Show notifications on sync"
 
-Use this item to enable or disable the notifications altogether. Disabling this item will completely suppress any notification, even errors will not be shown. I do not recommend disabling this.
+Use this item to enable or disable the notifications altogether. Disabling this item will suppress any notification, only errors will be shown. I do not recommend disabling this.
 
 [[[images/menu/menu_05-th.jpg]]](images/menu/menu_05.jpg)
 [[[images/menu/menu_06-th.jpg]]](images/menu/menu_06.jpg)
@@ -27,4 +27,4 @@ Use this item to enable or disable the notifications altogether. Disabling this 
 
 You can uninstall _RCLONE_SCRIPT_ completely using this menu item. See the following Wiki page for further explanation what happens then:
 
-[[Uninstall RCLONE_SCRIPT]]
+[[RCLONE_SCRIPT-uninstall]]
