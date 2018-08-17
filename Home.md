@@ -13,6 +13,7 @@
 ## Create remotes with RCLONE CONFIG
 
 * [Create a remote to DropBox](remote-DropBox)
+* [Create a remote to FTP](remote-FTP)
 * [Create a remote to Google Drive](remote-GoogleDrive)
 
 ## More
