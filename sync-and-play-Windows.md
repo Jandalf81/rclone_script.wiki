@@ -35,12 +35,13 @@ Either way, search for your emulator of choice and install it from one of these 
 
 ### Configure the core
 
-In theory, you can start playing now. But first, we need to tell _RetroArch_ where to look for your save files. Unfortunately, _RetroArch_ only has one setting for the `savefile_directory. It only allows an absolute path like `D:\RetroArch\saves`. Since we have created system specific save directories, this setting will not work without re-setting it whenever you want to play a ROM from another system...
+In theory, you can start playing now. But first, we need to tell _RetroArch_ where to look for your save files. Unfortunately, _RetroArch_ only has one setting for the `savefile_directory`. It only allows an absolute path like `D:\RetroArch\saves`. Since we have created system specific save directories, this setting will not work without re-setting it whenever you want to play a ROM from another system...
 
 But there is a solution! We need to create _Core Overrides_. Basically, we can set parameters for each core individually. Whenever a parameter is found in the _Core Overrides_, it will be used, else the default setting will apply.
 
 To create these _Core Overrides_ follow these simple steps:
 
+* Start _RetroArch_
 * Open any ROM using the core you wish to configure (`Main menu` --> `Load Content`)
 * After the ROM has loaded, open the _RetroArch menu_ (START + SELECT or simply F1)
 * You'll land in the `Quick Menu`
@@ -54,7 +55,7 @@ savefile_directory = "D:\path\to\savefiles\gba"
 savestate_directory = "D:\path\to\savefiles\gba"
 ```
 * Now, when you open the ROM with _RetroArch_, you'll see a notification in the lower left corner `Configuration override loaded`
-* You can also check if the paths we set with the _Core Override_ have been applied by looking at `Settings` --> `Directory' --> `Savefile` and `Savestate`
+* You can also check if the paths we set with the _Core Override_ have been applied by looking at `Settings` --> `Directory` --> `Savefile` and `Savestate`
 
 ## Actually sync the files with Windows
 
