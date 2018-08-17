@@ -4,10 +4,10 @@
 
 [[images/move-Savefiles_01.jpg]]
 
-* Open '\\retropie\roms' in one window and '\\retropie\saves' in another
+* Open '\\\\retropie\roms' in one window and '\\\\retropie\saves' in another
 
 [[[images/move-Savefiles_02-th.jpg]]](images/move-Savefiles_02.jpg)
 
-* Move the savefiles from '\\retropie\roms' to '\\retropie\saves'
+* Move the savefiles from '\\\\retropie\roms' to '\\\\retropie\saves'
 
 [[[images/move-Savefiles_03-th.jpg]]](images/move-Savefiles_03.jpg)
