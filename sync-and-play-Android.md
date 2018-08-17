@@ -1,4 +1,4 @@
-## Install RetroArch on Windows
+## Install RetroArch on Android
 
 * Download _RetroArch_ from [[https://play.google.com/store/apps/details?id=com.retroarch]]
 
@@ -23,7 +23,7 @@
   
 ## Configure the individual cores
 
-Cores are essentially the separate emulators _RetroArch_ uses to play the ROMs. These steps will have to be repeated for each and every core you wish to synchronize! You can have cores on your Windows machine that simply do not use the synchronization and keep their saves local only...
+Cores are essentially the separate emulators _RetroArch_ uses to play the ROMs. These steps will have to be repeated for each and every core you wish to synchronize! 
 
 ### Install the core
 
@@ -58,7 +58,7 @@ savestate_directory = "/storage/emulated/0/RetroArch/saves/gba"
 * Now, when you open the ROM with _RetroArch_, you'll see a notification in the lower left corner `Configuration override loaded`
 * You can also check if the paths we set with the _Core Override_ have been applied by looking at `Settings` --> `Directory` --> `Savefile` and `Savestate`
 
-## Actually sync the files with Windows
+## Actually sync the files with Android
 
 This one is up to you. _RCLONE_ let's you use a multitude of cloud services and I can not describe each and every way these services interact with your local machine.
 
