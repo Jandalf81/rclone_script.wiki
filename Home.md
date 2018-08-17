@@ -6,8 +6,9 @@
 ## RCLONE_SCRIPT
 
 * Then, you can [install RCLONE_SCRIPT](RCLONE_SCRIPT-install)
-* Next, take a look at [RCLONE_SCRIPT's menu](RCLONE_SCRIPT-menu)
+* You'll need to [manually move your savefiles](move-Savefiles)
 * Here you can see [RCLONE_SCRIPT in action](RCLONE_SCRIPT-in-action)
+* Next, take a look at [RCLONE_SCRIPT's menu](RCLONE_SCRIPT-menu)
 * Read this if you want to [uninstall RCLONE_SCRIPT](RCLONE_SCRIPT-uninstall)
 
 ## Create remotes with RCLONE CONFIG
