@@ -4,6 +4,8 @@ Pretty much the same like before. You still use EmulationStation to find a ROM t
 
 Please note that these examples use a remote to DropBox. If you configured another type of remote, the notifications will reflect that...
 
+Also note that the synchronization takes time. I'm speaking of seconds here, though. I have a 16 MBit connection (real 11 MBit) and use DropBox as a remote. Up- or downloading save files takes about 2 seconds as these are mostly tiny. Save states can be bigger and take more time, naturally. Everything else (actually starting the ROM or returning to EmulationStation) will wait for the synchronization to finish. It will take longer if the remote can not be accessed because _RCLONE_ tries to connect multiple times.
+
 ## When starting a ROM
 
 You'll still select a ROM like before
