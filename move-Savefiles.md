@@ -8,6 +8,6 @@
 
 [[[images/move-Savefiles_02-th.jpg]]](images/move-Savefiles_02.jpg)
 
-* Move the savefiles from '\\\\retropie\roms' to '\\\\retropie\saves'
+* Move the savefiles (anything but the ROM itself) from '\\\\retropie\roms' to '\\\\retropie\saves'
 
 [[[images/move-Savefiles_03-th.jpg]]](images/move-Savefiles_03.jpg)
