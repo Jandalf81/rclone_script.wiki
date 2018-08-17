@@ -45,10 +45,10 @@ To create these _Core Overrides_ follow these simple steps:
 * Open any ROM using the core you wish to configure (`Main menu` --> `Load Content`)
 * After the ROM has loaded, open the _RetroArch menu_ (START + SELECT or simply F1)
 * You'll land in the `Quick Menu`
-* Open to the last item there, `Configuration Override Options`
-* There, `Save Core Overrides`. This will create a new file in `.../RetroArch / config / <CORE NAME> / <CORE NAME>.cfg`
+* Open the last item there, `Configuration Override Options`
+* There, `Save Core Overrides`. This will create a new file in `... / RetroArch / config / <CORE NAME> / <CORE NAME>.cfg`
 * Exit _RetroArch_ now
-* Open the file you just created with any text editor. If you've followed these steps with the core 'mGBA' the file will be `.../RetroArch / config / mGBA / mGBA.cfg`
+* Open the file you just created with any text editor. If you've followed these steps with the core 'mGBA' the file will be `... / RetroArch / config / mGBA / mGBA.cfg`
 * The file should be empty. Add the following lines into it (of course you'll have to enter the real path to your sync'ed files...)
 ```
 savefile_directory = "D:\path\to\savefiles\gba"
@@ -61,7 +61,7 @@ savestate_directory = "D:\path\to\savefiles\gba"
 
 This one is up to you. _RCLONE_ let's you use a multitude of cloud services and I can not describe each and every way these services interact with your local machine.
 
-## An example
+# An example
 
 I use DropBox to sync these files, so my _Core Override_ files look like this:
 ```
@@ -70,3 +70,5 @@ savestate_directory = "C:\Users\<MyUserName>\Dropbox\RetroArch\gba"
 ```
 
 The synchronization is done by the official DropBox client. That's all there is to do.
+
+Anytime one of the savefiles in my DropBox are changed, they are automatically synchronized to my computer by the DropBox client. When starting the ROM with _RetroArch_ that savefile will be used (as I have created the _Core override_ files for all of my installed cores). The DropBox client will also synchronize any change back to the cloud automatically.
