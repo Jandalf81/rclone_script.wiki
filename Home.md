@@ -19,5 +19,5 @@
 
 ## More
 
-* Sync and play on Android
-* Sync and play on Windows
+* [Sync and play on Android](sync-and-play-Android)
+* [Sync and play on Windows](sync-and-play-Windows)
