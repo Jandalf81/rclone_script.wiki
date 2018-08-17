@@ -35,7 +35,7 @@ Either way, search for your emulator of choice and install it from one of these 
 
 ### Configure the core
 
-In theory, you can start playing now. But first, we need to tell _RetroArch_ where to look for your save files. Unfortunately, _RetroArch_ only has one setting for the 'savefile_directory'. It only allows an absolute path like 'D:\RetroArch\saves'. Since we have created system specific save directories, this setting will not work without re-setting it whenever you want to play a ROM from another system...
+In theory, you can start playing now. But first, we need to tell _RetroArch_ where to look for your save files. Unfortunately, _RetroArch_ only has one setting for the `savefile_directory. It only allows an absolute path like `D:\RetroArch\saves`. Since we have created system specific save directories, this setting will not work without re-setting it whenever you want to play a ROM from another system...
 
 But there is a solution! We need to create _Core Overrides_. Basically, we can set parameters for each core individually. Whenever a parameter is found in the _Core Overrides_, it will be used, else the default setting will apply.
 
@@ -49,8 +49,10 @@ To create these _Core Overrides_ follow these simple steps:
 * Exit _RetroArch_ now
 * Open the file you just created with any text editor. If you've followed these steps with the core 'mGBA' the file will be `.../RetroArch / config / mGBA / mGBA.cfg`
 * The file should be empty. Add the following lines into it (of course you'll have to enter the real path to your sync'ed files...)
-```savefile_directory = "D:\path\to\savefiles\gba"
-savestate_directory = "D:\path\to\savefiles\gba"```
+```
+savefile_directory = "D:\path\to\savefiles\gba"
+savestate_directory = "D:\path\to\savefiles\gba"
+```
 * Now, when you open the ROM with _RetroArch_, you'll see a notification in the lower left corner `Configuration override loaded`
 * You can also check if the paths we set with the _Core Override_ have been applied by looking at `Settings` --> `Directory' --> `Savefile` and `Savestate`
 
@@ -61,7 +63,9 @@ This one is up to you. _RCLONE_ let's you use a multitude of cloud services and 
 ## An example
 
 I use DropBox to sync these files, so my _Core Override_ files look like this:
-```savefile_directory = "C:\Users\<MyUserName>\Dropbox\RetroArch\gba"
-savestate_directory = "C:\Users\<MyUserName>\Dropbox\RetroArch\gba"```
+```
+savefile_directory = "C:\Users\<MyUserName>\Dropbox\RetroArch\gba"
+savestate_directory = "C:\Users\<MyUserName>\Dropbox\RetroArch\gba"
+```
 
 The synchronization is done by the official DropBox client. That's all there is to do.
